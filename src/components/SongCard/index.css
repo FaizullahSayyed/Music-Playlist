@@ -1,0 +1,37 @@
+li {
+  list-style: none;
+  padding: 0;
+}
+
+.song-card {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.song-image {
+  width: 140px;
+}
+
+.song-card-details-container {
+  display: flex;
+  justify-content: space-between;
+  flex: 1;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.song-duration-container {
+  display: flex;
+  align-items: center;
+  width: 70px;
+  justify-content: space-between;
+}
+
+.delete-button {
+  border: 0;
+  background-color: transparent;
+  cursor: pointer;
+  color: #ffffff;
+  font-size: 16px;
+}

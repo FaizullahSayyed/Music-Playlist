@@ -1,0 +1,67 @@
+.inner-container {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+}
+
+.singer-cover-container {
+  min-height: 30dvh;
+  display: flex;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/music-playlist/music-playlist-Edsheeran-bg.png');
+  background-position: center;
+  background-size: cover;
+  color: #ffffff;
+}
+
+.singer-details-container {
+  align-self: flex-end;
+  padding: 20px;
+}
+
+.songs-play-list-container {
+  background-color: #152850;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  min-height: 0;
+}
+
+.songs-search-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.songs-playlist-heading {
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.search-border {
+  border: 1px solid #ffffff;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.search-bar {
+  height: 20px;
+  background-color: #152850;
+  border: 0;
+  color: #ffffff;
+}
+
+.search-button {
+  background-color: transparent;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.songs-list-container {
+  flex: 1;
+  overflow-y: auto;
+  color: #ffffff;
+  min-height: 0;
+  padding: 0;
+}
