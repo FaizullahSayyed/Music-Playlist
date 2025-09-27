@@ -11,11 +11,11 @@ const SongCard = props => {
   return (
     <li className="song-card" key={id}>
       <div className="song-image-container">
-        <img src={imageUrl} alt={name} className="song-image" />
+        <img src={imageUrl} alt="track" className="song-image" />
       </div>
       <div className="song-card-details-container">
         <div className="song-name-container">
-          <h2 className="song-name">{name}</h2>
+          <p className="song-name">{name}</p>
           <p className="song-genre">{genre}</p>
         </div>
         <div className="song-duration-container">
@@ -25,6 +25,7 @@ const SongCard = props => {
               type="button"
               className="delete-button"
               onClick={onClickDelete}
+              data-testid="delete"
             >
               <FaTrash />
             </button>
